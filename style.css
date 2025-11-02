@@ -1,0 +1,26 @@
+body{
+  font-family: sans-serif;
+}
+
+header{
+    text-align: center;
+    background-color: #1fad15;
+    padding: 10px;
+}
+
+nav{
+    background-color: #38bf2e;
+    padding: 10px;
+}
+
+main{
+    background-color: #38bf2e;
+    padding: 10px;
+}
+
+footer{
+    text-align: center;
+    background-color: #132152;
+    padding: 5px;
+}
+/*Зроби цей сайт красивим 😉*/
