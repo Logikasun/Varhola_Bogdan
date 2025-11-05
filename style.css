@@ -1,5 +1,6 @@
 body{
   font-family: sans-serif;
+  background-color: #1fad15;
 }
 
 header{
@@ -23,4 +24,17 @@ footer{
     background-color: #132152;
     padding: 5px;
 }
-/*Зроби цей сайт красивим 😉*/
+
+img{
+    width:400px;
+}
+.myimage{
+    text-align: center;
+}
+
+h2{
+    text-align: center;
+}
+iframe{
+    margin-left: 100px;
+}
